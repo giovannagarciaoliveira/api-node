@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduVirtual - O Futuro do Ensino</title>
+    <style>
+        /* --- RESET BÁSICO --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- CABEÇALHO (HEADER) --- */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* --- HERO SECTION (BANNER) --- */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #3498db;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;        }
+
+        /* --- SEÇÃO DE VANTAGENS --- */
+        .features {
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .features h2 {
+            margin-bottom: 40px;
+            color: #2c3e50;
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 300px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+
+        /* --- SEÇÃO SOBRE --- */
+        .about {
+            background-color: #e8f4fc;
+            padding: 60px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-text {            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+        }
+
+        /* --- RESPONSIVIDADE --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; } /* Em um site real, aqui iria um menu hambúrguer */
+            header { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">Edu<span>Virtual</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Metodologia</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero">
+        <h1>Aprenda sem Fronteiras</h1>
+        <p>Descubra o poder da educação online. Flexibilidade, tecnologia e conteúdo de qualidade ao seu alcance, onde quer que você esteja.</p>
+        <a href="#" class="btn">Começar Agora</a>
+    </section>
+
+    <!-- Vantagens -->
+    <section class="features">
+        <h2>Por que escolher o ensino virtual?</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>Flexibilidade</h3>
+                <p>Estude no seu próprio ritmo e horário. Adapte o aprendizado à sua rotina diária.</p>
+            </div>
+            <div class="card">
+                <h3>Acessibilidade</h3>
+                <p>Acesso a conteúdos de qualquer lugar do mundo, apenas com uma conexão à internet.</p>
+            </div>
+            <div class="card">
+                <h3>Tecnologia</h3>
+                <p>Utilize as ferramentas mais modernas para interagir com professores e colegas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1351&q=80" alt="Estudantes online">
+        </div>
+        <div class="about-text">
+            <h2>Transformando o Futuro</h2>
+            <p>A educação virtual não é apenas uma alternativa, é uma evolução. Nós conectamos mentes brilhantes através de plataformas intuitivas.</p>
+            <br>
+            <p>Nossa missão é democratizar o conhecimento, garantindo que a distância geográfica nunca seja um obstáculo para o seu crescimento profissional e pessoal.</p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2023 EduVirtual. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
